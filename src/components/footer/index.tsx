@@ -378,6 +378,25 @@ const Footer: React.FC = () => {
           © {currentYear} Bearup International Ministries. All rights reserved. · Bringing Jesus
           Christ to the World
         </p>
+        <p style={{ fontSize: '14.5px', color: 'rgba(255,255,255,.6)', margin: '8px 0 0' }}>
+          Supported by{' '}
+          <a
+            href="https://freeforcharity.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: 'inherit', textDecoration: 'underline' }}
+          >
+            Free For Charity
+          </a>
+          {' | '}
+          <a
+            href="https://github.com/FreeForCharity/FFC-EX-bearupinternationalministries.org#manage-this-site"
+            rel="noopener"
+            style={{ color: 'inherit', textDecoration: 'underline' }}
+          >
+            Manage this site
+          </a>
+        </p>
       </div>
 
       <style>{`

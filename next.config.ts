@@ -3,6 +3,11 @@ import withBundleAnalyzer from '@next/bundle-analyzer'
 
 const nextConfig: NextConfig = {
   output: 'export',
+  // Emit each route as <route>/index.html. Without this, `next build`
+  // writes <route>.html, which GitHub Pages serves but which breaks
+  // filesystem-based link checking of ./out (and diverges from every
+  // other FFC site, all of which set this).
+  trailingSlash: true,
   // Images configuration
   images: {
     // This allows all images, local or external, to load without optimization
